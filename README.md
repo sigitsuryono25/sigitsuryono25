@@ -10,6 +10,8 @@ Clean architecture enjoyer. Stability > hype.
 ## 🌐 Connect with Me
 - 💼 LinkedIn: [Sigit Suryono](https://www.linkedin.com/in/sigit-suryono-2502s/)
 - 🧪 GitLab: [sigitsuryono25](https://gitlab.com/sigitsuryono25)
+- 💻 portfolio: [Mas Sigit Sur](https://massigitsur.my.id)
+- 🗄️ Company: [SurelabsID](https://surelabs.id)
 
 ---
 
